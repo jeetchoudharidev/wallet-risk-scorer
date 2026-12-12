@@ -1,0 +1,18 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw and generated Elliptic++ CSV datasets (exceed GitHub 100 MB limit; see README.md)
+data/raw/*.csv
+data/raw/*.part
+data/synthetic/*.csv
+
+# Local environment secrets and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

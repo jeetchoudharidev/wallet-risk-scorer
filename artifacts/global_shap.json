@@ -1,0 +1,270 @@
+{
+  "model_name": "XGBoost",
+  "explainer_mode": "tree",
+  "feature_importance": [
+    {
+      "feature_name": "fees_mean",
+      "display_name": "Mean Fee per Transaction (BTC)",
+      "family": "fee_structuring",
+      "mean_abs_shap": 1.040539
+    },
+    {
+      "feature_name": "tx_per_counterparty",
+      "display_name": "Transactions per Counterparty",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.658057
+    },
+    {
+      "feature_name": "fee_urgency_ratio",
+      "display_name": "Fee Urgency Spike Ratio (Max / Mean)",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.640071
+    },
+    {
+      "feature_name": "causal_neighbor_avg_txs",
+      "display_name": "1-Hop Peer Mean Transaction Activity",
+      "family": "graph_topology",
+      "mean_abs_shap": 0.538465
+    },
+    {
+      "feature_name": "fees_median",
+      "display_name": "Median Fee per Transaction (BTC)",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.453027
+    },
+    {
+      "feature_name": "fees_total",
+      "display_name": "Cumulative Transaction Fees (BTC)",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.36948
+    },
+    {
+      "feature_name": "out_degree",
+      "display_name": "Causal Graph Out-Degree (Outgoing Peers)",
+      "family": "graph_topology",
+      "mean_abs_shap": 0.364321
+    },
+    {
+      "feature_name": "fees_as_share_max",
+      "display_name": "Peak Fee-to-Volume Share",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.299782
+    },
+    {
+      "feature_name": "lifetime_in_blocks",
+      "display_name": "Wallet Active Lifetime (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.223604
+    },
+    {
+      "feature_name": "fees_as_share_mean",
+      "display_name": "Mean Fee-to-Volume Share",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.166405
+    },
+    {
+      "feature_name": "btc_transacted_total",
+      "display_name": "Total BTC Transacted Volume",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.141141
+    },
+    {
+      "feature_name": "btc_transacted_max",
+      "display_name": "Maximum Single-Tx BTC Volume",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.139864
+    },
+    {
+      "feature_name": "btc_sent_total",
+      "display_name": "Total BTC Sent",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.113933
+    },
+    {
+      "feature_name": "btc_transacted_median",
+      "display_name": "Median BTC per Transaction",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.107687
+    },
+    {
+      "feature_name": "btc_received_mean",
+      "display_name": "Mean BTC Received per Incoming Tx",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.104329
+    },
+    {
+      "feature_name": "btc_transacted_mean",
+      "display_name": "Mean BTC per Transaction",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.09411
+    },
+    {
+      "feature_name": "blocks_btwn_txs_min",
+      "display_name": "Minimum Inter-Transaction Interval (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.092071
+    },
+    {
+      "feature_name": "btc_sent_received_ratio",
+      "display_name": "Pass-Through Outflow Ratio (Sent / Received)",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.081694
+    },
+    {
+      "feature_name": "degree_asymmetry",
+      "display_name": "Graph Fan-Out vs. Fan-In Asymmetry",
+      "family": "graph_topology",
+      "mean_abs_shap": 0.075879
+    },
+    {
+      "feature_name": "blocks_btwn_txs_mean",
+      "display_name": "Mean Inter-Transaction Interval (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.075876
+    },
+    {
+      "feature_name": "transacted_w_address_total",
+      "display_name": "Unique Counterparty Addresses",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.070852
+    },
+    {
+      "feature_name": "net_flow_ratio",
+      "display_name": "Net Flow Imbalance Ratio",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.05804
+    },
+    {
+      "feature_name": "send_receive_tx_ratio",
+      "display_name": "Send-to-Receive Frequency Ratio",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.05248
+    },
+    {
+      "feature_name": "total_txs",
+      "display_name": "Total Wallet Transaction Count",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.05134
+    },
+    {
+      "feature_name": "btc_received_total",
+      "display_name": "Total BTC Received",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.044148
+    },
+    {
+      "feature_name": "in_degree",
+      "display_name": "Causal Graph In-Degree (Incoming Peers)",
+      "family": "graph_topology",
+      "mean_abs_shap": 0.040936
+    },
+    {
+      "feature_name": "blocks_btwn_txs_median",
+      "display_name": "Median Inter-Transaction Interval (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.036734
+    },
+    {
+      "feature_name": "total_degree",
+      "display_name": "Causal Graph Total Degree",
+      "family": "graph_topology",
+      "mean_abs_shap": 0.029553
+    },
+    {
+      "feature_name": "btc_sent_mean",
+      "display_name": "Mean BTC Sent per Outgoing Tx",
+      "family": "volume_flow",
+      "mean_abs_shap": 0.027037
+    },
+    {
+      "feature_name": "transacted_w_address_mean",
+      "display_name": "Mean Transactions per Counterparty (Raw)",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.024242
+    },
+    {
+      "feature_name": "num_txs_as_receiver",
+      "display_name": "Incoming Transaction Count",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.02134
+    },
+    {
+      "feature_name": "tx_size_dispersion",
+      "display_name": "Transaction Size Dispersion Ratio",
+      "family": "fee_structuring",
+      "mean_abs_shap": 0.018471
+    },
+    {
+      "feature_name": "num_txs_as_sender",
+      "display_name": "Outgoing Transaction Count",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.007896
+    },
+    {
+      "feature_name": "blocks_btwn_txs_max",
+      "display_name": "Maximum Inter-Transaction Interval (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.006956
+    },
+    {
+      "feature_name": "tx_velocity",
+      "display_name": "Transaction Burst Velocity (Tx / Block)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.005939
+    },
+    {
+      "feature_name": "repeated_counterparty_ratio",
+      "display_name": "Repeated Counterparty Concentration",
+      "family": "activity_counterparties",
+      "mean_abs_shap": 0.004334
+    },
+    {
+      "feature_name": "num_timesteps_appeared_in",
+      "display_name": "Active Time Steps Count",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.003389
+    },
+    {
+      "feature_name": "blocks_spread",
+      "display_name": "Inter-Transaction Cadence Spread (Blocks)",
+      "family": "temporal_burstiness",
+      "mean_abs_shap": 0.002759
+    },
+    {
+      "feature_name": "sentinel_blocks_btwn_txs_mean",
+      "display_name": "Single-Tx / Missing Mean Block Interval Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature_name": "sentinel_blocks_btwn_txs_min",
+      "display_name": "Single-Tx / Missing Min Block Interval Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature_name": "sentinel_blocks_btwn_txs_max",
+      "display_name": "Single-Tx / Missing Max Block Interval Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature_name": "sentinel_fees_as_share_max",
+      "display_name": "Missing Peak Fee Share Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature_name": "sentinel_btc_transacted_min",
+      "display_name": "Missing Min BTC Volume Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "feature_name": "sentinel_transacted_w_address_total",
+      "display_name": "Missing Counterparty Count Flag",
+      "family": "sentinel_missingness",
+      "mean_abs_shap": 0.0
+    }
+  ]
+}

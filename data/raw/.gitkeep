@@ -1,0 +1,5 @@
+# Place real Elliptic++ CSV files in this directory:
+# - wallets_features.csv (or wallets_features_classes_combined.csv)
+# - wallets_classes.csv
+# - AddrAddr_edgelist.csv
+# If empty, the pipeline automatically generates synthetic Elliptic++-compatible CSVs in data/synthetic/.
