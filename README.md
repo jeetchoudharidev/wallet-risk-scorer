@@ -1,4 +1,4 @@
-# Member 3: AI/ML-Based Wallet Risk Scoring Engine
+AI/ML-Based Wallet Risk Scoring Engine
 
 Risk scoring subsystem for a four-member automated cryptocurrency cyber-fraud tracing pipeline:
 **Member 1** (Transaction Graph Analysis) → **Member 2** (Suspicious Intermediary Detection & Clustering) → **Member 3** (AI/ML Wallet Risk Scoring) → **Member 4** (Exchange/VASP Attribution).
